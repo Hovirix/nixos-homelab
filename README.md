@@ -24,7 +24,6 @@ The complete host, storage layout, networking, secrets, backups, and application
 * [Services](#services)
 * [Repository](#repository)
 * [Recovery Model](#recovery-model)
-* [Project Status](#project-status)
 * [License](#license)
 
 ## Background
